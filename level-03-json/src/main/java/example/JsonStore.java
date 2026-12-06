@@ -23,6 +23,6 @@ public class JsonStore {
         if (students == null || students.stream().anyMatch(x -> x == null)) {
             throw new IOException("Expected a list of non-null students");
         }
-        return students;
+        return List.of();
     }
 }
