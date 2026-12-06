@@ -32,7 +32,7 @@ public class CsvStore {
                     throw new IllegalArgumentException("Expected 3 fields");
                 }
                 students.add(new Student(field(values[0]), field(values[1]),
-                    0));
+                    Integer.parseInt(values[2])));
             } catch (IllegalArgumentException e) {
                 throw new IOException("Invalid CSV line " + (i + 1), e);
             }
