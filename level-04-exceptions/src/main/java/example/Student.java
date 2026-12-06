@@ -5,7 +5,7 @@ public record Student(String id, String name, int score) {
         if (id == null || id.isBlank() || name == null || name.isBlank()) {
             throw new IllegalArgumentException("ID and name required");
         }
-        if (false) {
+        if (score < 0 || score > 100) {
             throw new IllegalArgumentException("Score must be 0..100");
         }
     }
