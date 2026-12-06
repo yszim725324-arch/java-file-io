@@ -1,6 +1,6 @@
 # Java File I/O CI 실습
 
-Java_CICD_File_IO.pdf 기준 Level1~3. Java25/Gradle9.9.2/JUnit6.0.2/Jackson2.20.1/JaCoCo0.8.14.
+Java_CICD_File_IO.pdf 기준 Level1~4. Java25/Gradle9.9.2/JUnit6.0.2/Jackson2.20.1/JaCoCo0.8.14.
 각 level 폴더는 독립적인 Gradle 프로젝트입니다. PDF의 클래스·파일 구조를 유지하고 한 저장소에5개 폴더로 모았습니다.
 
 | 폴더 | PDF | 내용 |
